@@ -27,6 +27,12 @@ python -m http.server 8000
 
 Visit `http://localhost:8000`.
 
+## Deployment
+
+The site is deployed to GitHub Pages whenever changes are pushed to `main`.
+After the first successful deployment, visit
+https://jerryesonyo.github.io/my-portfolio/.
+
 ## Project data
 
 Project cards are stored in the `projects` array near the top of `js/main.js`.
