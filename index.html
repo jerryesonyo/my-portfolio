@@ -1,41 +1,258 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <title>
-        portfolio
-    </title>
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale1.0">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Jerry Esonyo is a Cameroonian web developer, AI prompt engineer and business-minded innovator."
+    >
+    <meta name="theme-color" content="#05070A">
+    <title>Jerry Esonyo | Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-</head>
-<body>
-    <nav class="nav bar">
-        <ul>
-            <li><a href="index.html"> Home</a>
-                 <li><a href="About.html">About</a>
-                     <li><a href="projects.html">projects</a>
-                         <li><a href="contacts.html">contacts</a>
-        </ul>
-    </nav>
-    <main>
-        <h3>
-             This is a home page 
-        </h3>
-        <P><pre>
-            Lorem ipsum dolor sit amet
-        
-            consectetur, adipisicing elit.
-            Atque perferendis 
-            deserunt provident libero perspiciatis, ab animi 
-            
-            repellat saepe voluptatibus quidem. Consectetur quasi 
-            eius quos facere accusamus a ducimus temporibus 
-            aperiam!</P></pre>
+    <button
+      class="menu-button"
+      type="button"
+      aria-expanded="false"
+      aria-controls="sidebar"
+      aria-label="Open navigation menu"
+    >
+      <i class="bi bi-list" aria-hidden="true"></i>
+    </button>
+
+    <aside class="sidebar" id="sidebar" aria-label="Portfolio navigation">
+      <div class="sidebar__profile">
+        <img
+          class="sidebar__photo"
+          src="images/profile.jpg"
+          alt="Portrait of Jerry Esonyo wearing glasses, a cap, and a formal vest"
+          width="112"
+          height="112"
+        >
+        <p class="sidebar__name">Jerry Esonyo</p>
+        <p class="sidebar__role">HND1 Software Engineering Student</p>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Main navigation">
+        <a class="sidebar-link is-active" href="#home" data-section="home">
+          <span class="sidebar-link__icon" aria-hidden="true"><i class="bi bi-house-door"></i></span>
+          <span>Home</span>
+        </a>
+        <a class="sidebar-link" href="#about" data-section="about">
+          <span class="sidebar-link__icon" aria-hidden="true"><i class="bi bi-person"></i></span>
+          <span>About</span>
+        </a>
+        <a class="sidebar-link" href="#skills" data-section="skills">
+          <span class="sidebar-link__icon" aria-hidden="true"><i class="bi bi-code-slash"></i></span>
+          <span>Skills</span>
+        </a>
+        <a class="sidebar-link" href="#projects" data-section="projects">
+          <span class="sidebar-link__icon" aria-hidden="true"><i class="bi bi-grid"></i></span>
+          <span>Projects</span>
+        </a>
+        <a class="sidebar-link" href="#contact" data-section="contact">
+          <span class="sidebar-link__icon" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+          <span>Contact</span>
+        </a>
+      </nav>
+
+      <p class="sidebar__location"><span aria-hidden="true"><i class="bi bi-geo-alt"></i></span> Yaoundé, Cameroon</p>
+    </aside>
+
+    <main class="main-content" id="main-content">
+      <section class="dashboard-section home-section" id="home" aria-labelledby="home-title" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="section-heading__eyebrow"><span aria-hidden="true">01 //</span> HOME</p>
+            <h1 id="home-title">Jerry Esonyo<span class="accent">.</span></h1>
+          </div>
+          <p class="section-heading__description">
+            Cameroonian web developer, AI prompt engineer and business-minded innovator.
+          </p>
+        </div>
+
+        <div class="home-panel">
+          <div class="home-panel__content">
+            <p class="status-line"><span class="status-line__dot" aria-hidden="true"></span> CAMEROONIAN WEB DEVELOPER</p>
+            <h2>Learning, building<br>and creating value<span class="accent">.</span></h2>
+            <p class="home-panel__intro">
+              Jerry Esonyo is a Cameroonian web developer, AI prompt engineer and
+              business-minded innovator, recognized for his commitment to learning,
+              building and creating value across both tech and entrepreneurship.
+            </p>
+            <a class="primary-button" href="#contact">
+              Contact me
+              <span aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+            </a>
+          </div>
+
+          <div class="home-panel__photo" aria-label="Profile image">
+            <div class="code-frame" aria-hidden="true">
+              <span>profile.jpg</span>
+              <span>100%</span>
+            </div>
+            <img
+              class="home-photo"
+              src="images/profile.jpg"
+              alt="Jerry Esonyo in glasses, a cap, and a formal vest"
+              width="320"
+              height="320"
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard-section" id="about" aria-labelledby="about-title" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="section-heading__eyebrow"><span aria-hidden="true">02 //</span> ABOUT</p>
+            <h2 id="about-title">About me<span class="accent">.</span></h2>
+          </div>
+          <p class="section-heading__description">
+            A brief introduction based on my portfolio profile.
+          </p>
+        </div>
+
+        <div class="about-panel">
+          <div class="about-panel__code" aria-hidden="true">
+            <p><span>01</span> const profile = {</p>
+            <p><span>02</span> &nbsp;&nbsp;name: "Jerry Esonyo",</p>
+            <p><span>03</span> &nbsp;&nbsp;location: "Yaoundé",</p>
+            <p><span>04</span> &nbsp;&nbsp;status: "Learning &amp; building"</p>
+            <p><span>05</span> };</p>
+          </div>
+          <div class="about-panel__copy">
+            <p>
+              Jerry is currently pursuing HND1 in Computer Software Engineering at
+              YIBS in Yaoundé.
+            </p>
+            <p>
+              He is an active learner and community builder who shares his progress,
+              collaborates with peers and contributes to Cameroon’s growing tech
+              ecosystem through teamwork, creativity and continuous improvement.
+            </p>
+            <p>
+              He maintains a growing professional presence on LinkedIn and GitHub,
+              where he showcases his projects, skills and professional journey.
+            </p>
+            <p>
+              <a
+                class="primary-button"
+                href="https://www.linkedin.com/in/jerry-esonyo-2a41a53a0/edit/intro"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn <span aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+              </a>
+              <a
+                class="primary-button"
+                href="https://github.com/jerryesonyo"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="bi bi-github" aria-hidden="true"></i> GitHub <span aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard-section" id="skills" aria-labelledby="skills-title" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="section-heading__eyebrow"><span aria-hidden="true">03 //</span> SKILLS</p>
+            <h2 id="skills-title">Skill areas<span class="accent">.</span></h2>
+          </div>
+          <p class="section-heading__description">
+            Areas I work in or am developing through my studies and interests.
+          </p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><i class="bi bi-code-slash"></i></div>
+            <p class="skill-card__number">01</p>
+            <h3>Web Developer</h3>
+            <p>Jerry builds functional, user-focused websites and continues expanding his skills in modern web technologies.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><i class="bi bi-robot"></i></div>
+            <p class="skill-card__number">02</p>
+            <h3>AI Prompt Engineer</h3>
+            <p>He designs effective prompts, explores AI-driven solutions and integrates artificial intelligence into practical workflows and digital products.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><i class="bi bi-briefcase"></i></div>
+            <p class="skill-card__number">03</p>
+            <h3>Business Person</h3>
+            <p>Jerry approaches technology with an entrepreneurial mindset, engaging in business initiatives, collaborations and projects that blend innovation with real-world impact.</p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true"><i class="bi bi-cpu"></i></div>
+            <p class="skill-card__number">04</p>
+            <h3>Hardware Maintenance</h3>
+            <p>Computer hardware maintenance and practical technical learning.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-section" id="projects" aria-labelledby="projects-title" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="section-heading__eyebrow"><span aria-hidden="true">04 //</span> PROJECTS</p>
+            <h2 id="projects-title">Projects<span class="accent">.</span></h2>
+          </div>
+          <p class="section-heading__description">
+            A collection of the work I have created.
+          </p>
+        </div>
+
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="dashboard-section" id="contact" aria-labelledby="contact-title" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="section-heading__eyebrow"><span aria-hidden="true">05 //</span> CONTACT</p>
+            <h2 id="contact-title">Let’s connect<span class="accent">.</span></h2>
+          </div>
+          <p class="section-heading__description">
+            Choose a channel and send me a message.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:jerryesonyo7@gmail.com">
+            <div class="contact-card__icon" aria-hidden="true"><i class="bi bi-envelope"></i></div>
+            <div>
+              <p>Email</p>
+              <strong>jerryesonyo7@gmail.com</strong>
+            </div>
+            <span class="contact-card__arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://wa.me/237652280564"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="contact-card__icon" aria-hidden="true"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <p>WhatsApp</p>
+              <strong>652280564</strong>
+            </div>
+            <span class="contact-card__arrow" aria-hidden="true"><i class="bi bi-arrow-up-right"></i></span>
+          </a>
+        </div>
+      </section>
     </main>
 
-
-
-
-
-</body>
+    <div class="sidebar-backdrop" aria-hidden="true"></div>
+  </body>
 </html>

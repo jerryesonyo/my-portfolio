@@ -1,0 +1,20 @@
+# Local environment and deployment files
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Dependencies and package caches
+node_modules/
+.npm/
+
+# Logs and local artifacts
+*.log
+portfolio-dashboard.png
+*.tmp
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,7 +1,34 @@
-My Portfolio Website 🌐
-Hello! 👋 I'm a new developer, and this is my first project—a personal portfolio website. I'm excited to showcase my skills, projects, and learnings through this site.
+# Jerry Esonyo - Portfolio
 
-About This Project 🎯
-This portfolio website is a space where I can present my work, share my journey as a developer, and connect with potential employers or collaborators.
-It includes sections like About Me, Projects, Skills, and Contact.
+A responsive, developer-dashboard style portfolio built with semantic HTML,
+CSS, and vanilla JavaScript.
 
+## Folder structure
+
+```text
+my-portfolio/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js
+├── images/
+│   └── profile.jpg
+└── README.md
+```
+
+## Run locally
+
+Open `index.html` directly in a browser, or start a local server:
+
+```sh
+python -m http.server 8000
+```
+
+Visit `http://localhost:8000`.
+
+## Project data
+
+Project cards are stored in the `projects` array near the top of `js/main.js`.
+The first card links to the portfolio repository until a separate live project
+URL is available.
