@@ -30,7 +30,8 @@ Visit `http://localhost:8000`.
 ## Deployment
 
 The site is deployed to GitHub Pages whenever changes are pushed to `main`.
-After the first successful deployment, visit
+For initial setup, set the repository's Pages source to **GitHub Actions** in
+Settings → Pages. After deployment completes, visit
 https://jerryesonyo.github.io/my-portfolio/.
 
 ## Project data
