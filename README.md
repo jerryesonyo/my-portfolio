@@ -29,10 +29,11 @@ Visit `http://localhost:8000`.
 
 ## Deployment
 
-The site is deployed to GitHub Pages whenever changes are pushed to `main`.
-For initial setup, set the repository's Pages source to **GitHub Actions** in
-Settings → Pages. After deployment completes, visit
-https://jerryesonyo.github.io/my-portfolio/.
+Deploy the static site to Vercel from the project root with:
+
+```sh
+vercel --prod
+```
 
 ## Project data
 
